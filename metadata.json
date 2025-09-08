@@ -1,0 +1,5 @@
+{
+  "name": "AI Presentation Generator",
+  "description": "An application that uses the Gemini API with search grounding to generate multi-slide presentations on any topic, complete with Mermaid.js diagrams for visual explanations.",
+  "requestFramePermissions": []
+}
